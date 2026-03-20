@@ -1,12 +1,14 @@
 import { reactive, computed } from 'vue'
 import pyqt5Theme from '../pyqt5/index.js'
+import elementPlusTheme from '../element-plus/index.js'
 
 const themes = {
-  pyqt5: pyqt5Theme
+  pyqt5: pyqt5Theme,
+  'element-plus': elementPlusTheme
 }
 
 const state = reactive({
-  currentTheme: 'pyqt5',
+  currentTheme: 'element-plus',
   appliedStyles: ''
 })
 

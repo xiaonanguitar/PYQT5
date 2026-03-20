@@ -34,7 +34,7 @@ import { useTheme } from './themes/manager'
 import PyQtForm from './components/PyQtForm.vue'
 
 const { initTheme, availableThemes, applyTheme } = useTheme()
-const currentThemeName = ref('pyqt5')
+const currentThemeName = ref('element-plus')
 
 onMounted(() => {
   initTheme()
